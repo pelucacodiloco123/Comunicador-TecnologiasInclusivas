@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Toto</string>
+    <string name="start">Inicio</string>
+    <string name="stop">Parar</string>
+    <string name="title_activity_opciones">Opciones</string>
+    <string name="local_service_started"></string>
+    <string name="title_activity_texto">TextoAct</string>
+</resources>

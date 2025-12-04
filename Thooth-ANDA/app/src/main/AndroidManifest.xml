@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.prontec.thooth">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/logoaumentando"
+        android:label="@string/app_name"
+        android:largeHeap="true"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+        <activity android:name=".MainPersonalizar"></activity>
+        <activity
+            android:name=".MainActivity"
+            android:screenOrientation="landscape"
+            android:theme="@style/AppTheme.customTheme" />
+        <activity
+            android:name=".MenuActivity"
+            android:screenOrientation="landscape">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".PPasosActivity"
+            android:screenOrientation="landscape"
+            android:theme="@style/AppTheme.customTheme" />
+        <activity
+            android:name=".Opciones"
+            android:screenOrientation="landscape"
+            android:theme="@style/AppTheme.customTheme" />
+        <activity
+            android:name=".helpers.Pop"
+            android:screenOrientation="landscape"
+            android:theme="@style/Theme.Transparent" />
+        <activity
+            android:name=".helpers.Popmal"
+            android:screenOrientation="landscape"
+            android:theme="@style/Theme.Transparent" />
+
+        <activity
+            android:name=".Entretenimiento"
+            android:screenOrientation="landscape"
+            android:theme="@style/AppTheme.customTheme" />
+
+        <activity
+            android:name=".EnsenarActivity"
+            android:screenOrientation="landscape"
+            android:theme="@style/AppTheme.customTheme" />
+        <activity
+            android:name=".MenuEnsenarActivity"
+            android:screenOrientation="landscape"
+            android:theme="@style/AppTheme.customTheme" />
+        <activity
+            android:name=".PPMenuActivity"
+            android:screenOrientation="landscape"
+            android:theme="@style/AppTheme.customTheme" />
+        <activity
+            android:name=".MenuEntretenimiento"
+            android:screenOrientation="landscape"
+            android:theme="@style/AppTheme.customTheme" />
+        <activity
+            android:name=".MusicaActivity"
+            android:screenOrientation="landscape"
+            android:theme="@style/AppTheme.customTheme" />
+        <activity
+            android:name=".FormarActivity"
+            android:screenOrientation="landscape"
+            android:theme="@style/AppTheme.customTheme" />
+        <activity
+            android:name=".FinActivity"
+            android:screenOrientation="landscape"
+            android:theme="@style/AppTheme.customTheme" />
+        <service
+            android:name=".helpers.BluService"
+            android:exported="false" />
+    </application>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+
+    <uses-permission android:name="android.permission.BLUETOOTH" />
+
+</manifest>

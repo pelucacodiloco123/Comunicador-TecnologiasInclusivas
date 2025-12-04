@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondoapp"
+    android:gravity="center_vertical|center_horizontal"
+    android:orientation="vertical"
+    tools:context="com.example.cesar.thoth.PPasosActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:gravity="center_vertical|center_horizontal"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/txtpptitulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="@font/quicksandbold"
+            android:gravity="center"
+            android:text="ENCUENTRA EL IGUAL"
+            android:textColor="@color/letracolorapp"
+            android:textSize="40sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/imgmain"
+            android:layout_width="380dp"
+            android:layout_height="380dp"
+            android:layout_weight="1"
+            app:srcCompat="@drawable/set3" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="541dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:layout_weight="0.85"
+        android:baselineAligned="false"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:weightSum="1">
+
+        <ImageSwitcher
+            android:id="@+id/image_past"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_marginRight="70dp"
+            android:alpha="0.5"
+            android:visibility="invisible">
+
+        </ImageSwitcher>
+
+        <ImageSwitcher
+            android:id="@+id/image_principal"
+            android:layout_width="300dp"
+            android:layout_height="300dp"
+            android:layout_weight="0.00">
+
+        </ImageSwitcher>
+
+        <ImageSwitcher
+            android:id="@+id/image_next"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_marginLeft="70dp"
+            android:layout_marginRight="20dp"
+            android:alpha="0.5"
+            android:visibility="invisible">
+
+        </ImageSwitcher>
+
+    </LinearLayout>
+
+</LinearLayout>
+
